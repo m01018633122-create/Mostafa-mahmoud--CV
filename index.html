@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mostafa Mahmoud Eid | Elite CV</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:linear-gradient(135deg,#0f0c29,#302b63,#24243e);
+color:white;
+overflow-x:hidden;
+}
+
+/* Navigation */
+.navbar{
+position:fixed;
+top:0;
+width:100%;
+display:flex;
+justify-content:center;
+gap:40px;
+padding:20px;
+background:rgba(0,0,0,0.6);
+backdrop-filter:blur(15px);
+z-index:1000;
+}
+
+.navbar button{
+background:none;
+border:none;
+color:#aaa;
+font-weight:600;
+font-size:16px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.navbar button:hover{
+color:#00f5ff;
+}
+
+/* Sections */
+.section{
+display:none;
+max-width:1100px;
+margin:120px auto 60px;
+padding:40px;
+background:rgba(255,255,255,0.05);
+border-radius:25px;
+backdrop-filter:blur(20px);
+box-shadow:0 15px 40px rgba(0,0,0,0.6);
+animation:fadeIn 0.8s ease;
+}
+
+.section.active{
+display:block;
+}
+
+@keyframes fadeIn{
+from{opacity:0; transform:translateY(30px);}
+to{opacity:1; transform:translateY(0);}
+}
+
+h1{
+font-size:42px;
+background:linear-gradient(90deg,#00f5ff,#ff00ff);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+}
+
+h2{
+margin:30px 0 15px;
+color:#00f5ff;
+}
+
+.profile{
+display:flex;
+align-items:center;
+gap:40px;
+flex-wrap:wrap;
+}
+
+.profile img{
+width:170px;
+height:170px;
+border-radius:50%;
+object-fit:cover;
+border:4px solid #00f5ff;
+box-shadow:0 0 40px #00f5ff;
+}
+
+.typing{
+color:#00f5ff;
+margin-top:10px;
+font-weight:500;
+}
+
+.skill{
+display:inline-block;
+margin:6px;
+padding:8px 18px;
+border-radius:25px;
+background:linear-gradient(45deg,#00f5ff,#ff00ff);
+font-weight:600;
+transition:0.3s;
+}
+
+.skill:hover{
+transform:scale(1.1);
+}
+
+.card{
+margin-bottom:20px;
+padding:20px;
+border-left:4px solid #00f5ff;
+background:rgba(255,255,255,0.08);
+border-radius:15px;
+}
+
+.btn{
+display:inline-block;
+margin-top:20px;
+padding:10px 22px;
+border-radius:25px;
+background:linear-gradient(45deg,#00f5ff,#ff00ff);
+color:white;
+text-decoration:none;
+font-weight:600;
+transition:0.3s;
+}
+
+.btn:hover{
+transform:scale(1.1);
+}
+
+.footer{
+text-align:center;
+margin:40px 0;
+opacity:0.6;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="navbar">
+<button onclick="showSection('page1')">Personal</button>
+<button onclick="showSection('page2')">Education</button>
+<button onclick="showSection('page3')">Experience</button>
+</div>
+
+<!-- PAGE 1 -->
+<div id="page1" class="section active">
+
+<div class="profile">
+<img src="mostafa.jpg.jpeg" alt="Mostafa Mahmoud profile picture">
+<div>
+<h1>Mostafa Mahmoud Eid</h1>
+<div class="typing" id="typing"></div>
+
+<p style="margin-top:10px;opacity:0.85;">
+📅 1 January 2005 <br>
+📞 01146191185 <br>
+✉️ m01018633122@gmail.com
+</p>
+
+<a href="#" class="btn">Download CV</a>
+</div>
+</div>
+
+<h2>Professional Summary</h2>
+<p style="line-height:1.7; opacity:0.9;">
+Computer Science student building strong academic and technical foundations.
+Actively preparing for internships and entry-level software engineering roles.
+Focused on clean architecture, problem solving, and scalable solutions.
+</p>
+
+<h2>Hobbies & Interests</h2>
+<div>
+<span class="skill">Problem Solving</span>
+<span class="skill">Competitive Programming</span>
+<span class="skill">Tech Research</span>
+<span class="skill">UI Design</span>
+<span class="skill">Reading Tech Blogs</span>
+</div>
+
+</div>
+
+<!-- PAGE 2 -->
+<div id="page2" class="section">
+
+<h2>Education</h2>
+<div class="card">
+<strong>B.Sc. Computer Science & IT</strong><br>
+East Port Said Private University<br>
+2023 – 2027 (Expected)
+</div>
+
+<h2>Technical Skills</h2>
+<div>
+<span class="skill">Python</span>
+<span class="skill">C++</span>
+<span class="skill">Java</span>
+<span class="skill">SQL</span>
+<span class="skill">HTML5</span>
+<span class="skill">CSS3</span>
+<span class="skill">JavaScript</span>
+<span class="skill">OOP</span>
+<span class="skill">Data Structures</span>
+<span class="skill">Algorithms</span>
+<span class="skill">Git & GitHub</span>
+<span class="skill">Database Design</span>
+</div>
+
+<h2>Soft Skills</h2>
+<div>
+<span class="skill">Teamwork</span>
+<span class="skill">Communication</span>
+<span class="skill">Leadership</span>
+<span class="skill">Time Management</span>
+<span class="skill">Critical Thinking</span>
+</div>
+
+</div>
+
+<!-- PAGE 3 -->
+<div id="page3" class="section">
+
+<h2>Experience</h2>
+
+<div class="card">
+<strong>Academic Projects</strong>
+<ul style="margin-top:10px; line-height:1.6;">
+<li>Student Management System using C++ and OOP principles.</li>
+<li>Relational Database System with optimized SQL queries.</li>
+<li>Responsive Portfolio Website using HTML, CSS, JavaScript.</li>
+</ul>
+</div>
+
+<div class="card">
+<strong>Internship Preparation</strong>
+<p style="margin-top:10px;">
+Actively training in Data Structures, Algorithms, and Backend fundamentals
+to qualify for competitive internships.
+</p>
+</div>
+
+<h2>Contact Details</h2>
+<p>
+📧 m01018633122@gmail.com <br>
+📱 01146191185 <br>
+🌍 Egypt
+</p>
+
+</div>
+
+<div class="footer">
+© 2026 Mostafa Mahmoud Eid | Elite Professional CV
+</div>
+
+<script>
+
+/* Typing Effect */
+const text="Computer Science Student | Future Software Engineer";
+let i=0;
+function typing(){
+if(i<text.length){
+document.getElementById("typing").innerHTML+=text.charAt(i);
+i++;
+setTimeout(typing,50);
+}
+}
+typing();
+
+/* Page Switching */
+function showSection(id){
+document.querySelectorAll('.section').forEach(sec=>{
+sec.classList.remove('active');
+});
+document.getElementById(id).classList.add('active');
+}
+
+</script>
+
+</body>
+</html>
